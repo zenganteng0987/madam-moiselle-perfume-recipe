@@ -6,5 +6,5 @@
 
 A short original inspired-by DIY recipe for Madam Moiselle perfume, built
 from its public notes — not the proprietary commercial formula. `main.ts`
-writes the 275-character recipe to `/output/entry.txt`. See
+writes the 274-character recipe to `/output/entry.txt`. See
 `CANDIDATES.md` for the compared variants and scorecard.
