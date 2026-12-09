@@ -4,30 +4,25 @@ Gate: 1–280 characters. Judge order: on-subject recipe, fidelity to public
 notes, followable proportions/maceration, safety, vividness. All variants are
 original inspired-by recipes, not the proprietary commercial formula.
 
-## A (275 chars) — chosen
+## V2 chosen I2 (274 chars) — scorecard 94
 
-Madam Moiselle inspired-by: 30ml perfumer's alcohol + drops orange10 mandarin8 bergamot8 orange-blossom6; Turkish rose8 jasmine8 ylang-ylang4 mimosa4; patchouli6 white-musk6 vanilla4 vetiver3 tonka3 opoponax2. Macerate sealed dark 3wk, shake daily. Patch-test skin; no flame.
+Citrus-rose Madam Moiselle inspired-by: 30ml perfumer alcohol+drops orange10 mandarin8 bergamot8 orange-blossom6; Turkish rose8 jasmine8 ylang4 mimosa4; patchouli6 white-musk6 vanilla4 vetiver3 tonka3 opoponax2. Seal dark 3wk, shake daily, filter. Patch-test; no flame/eyes.
 
-## B (274 chars)
-
-Citrus-rose over warm musk, Madam Moiselle inspired-by: 30ml perfumer's alcohol + drops orange8 mandarin6 bergamot6 orange-blossom5; Turkish rose10 jasmine9 ylang-ylang5 mimosa5; patchouli5 white-musk7 vanilla4 vetiver2 tonka3 opoponax2. Rest dark 3wk; patch-test, no flame.
-
-## C (277 chars)
-
-DIY Madam Moiselle inspired-by: drops into 30ml perfumer's alcohol: orange9 mandarin7 bergamot7 orange-blossom5; Turkish rose7 jasmine7 ylang-ylang3 mimosa3; patchouli5 white-musk5 vanilla3 vetiver2 tonka2 opoponax2. Seal, macerate dark 4wk, shake daily. Patch-test; flammable.
-
-## Scorecard (100)
+## Audit 6 varian baru (retry 10 Des)
 
 Weights: fidelity/on-subject 35, followable proportions + maceration 30,
-safety 20, vivid/clarity 15.
+safety 20, vivid/clarity 15. Standing V1 A = 92 (34+29+18+11).
 
-| Variant | Fidelity /35 | Followable /30 | Safety /20 | Vivid /15 | Total |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| A | 34 | 29 | 18 | 11 | **92** |
-| B | 33 | 26 | 17 | 14 | 90 |
-| C | 32 | 28 | 16 | 10 | 86 |
+| Variant | Chars | Fidelity | Followable | Safety | Vivid | Total |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| D2 citrus, rose, warm musk | 273 | 34 | 29 | 18 | 13 | 94 |
+| E2 DIY + rest 48h | 275 | 34 | 29 | 17 | 11 | 91 |
+| F2 sparkling citrus over rose | 284 | — | — | — | — | gate fail |
+| G2 spray-test | 274 | 34 | 29 | 17 | 11 | 91 |
+| H2 bright-to-warm | 275 | 34 | 29 | 18 | 13 | 94 |
+| I2 citrus-rose + filter + no eyes | 274 | 34 | 29 | 19 | 12 | **94** |
 
-A wins: all 14 public notes with top/heart/base proportions in drops per
-30ml perfumer's alcohol, explicit sealed dark maceration with daily shaking,
-and both patch-test and flame warnings. B is more vivid but its maceration
-step is vaguer; C is followable but plainer and its safety note is weaker.
+I2 dipilih atas D2/H2 (sama 94): satu-satunya yang menambah langkah filter
+sesudah maceration dan peringatan mata, sambil mempertahankan semua 14 notes,
+proporsi drops/30ml, dan macerate sealed dark 3wk shake daily dari V1.
+Jelas di atas standing 92 dan ambang submit 93.
